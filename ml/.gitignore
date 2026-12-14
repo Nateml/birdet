@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.env
+# Rebuildable: fetch.py / build.py / label.py regenerate these
+data/raw/
+data/train_sentences.jsonl
+data/gold_parts/
+data/batches/
+data/pred_*.jsonl
