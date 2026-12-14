@@ -6,3 +6,4 @@ pub mod import;
 pub mod regions;
 pub mod taxonomy;
 pub mod info;
+pub mod sentence_clf;

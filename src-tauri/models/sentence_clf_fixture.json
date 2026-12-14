@@ -1,0 +1,1465 @@
+[
+{
+"input": "[Description] Females produce a wheezy note during courtship feeding by the male.",
+"proba": [
+0.687965,
+0.220406,
+0.00670916,
+0.0749676,
+0.00995282
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] The western Bonelli's warbler (Phylloscopus bonelli) is a warbler in the leaf warbler genus Phylloscopus.",
+"proba": [
+0.0196034,
+0.0381407,
+0.103342,
+0.0268327,
+0.812081
+],
+"label": "other"
+},
+{
+"input": "[Habitat and Foraging] It is commonly found along the edges and clearings of lowland and lower montane forests, including areas with African juniper and Podocarpus trees.",
+"proba": [
+0.00988996,
+0.00759272,
+0.903041,
+0.0640044,
+0.0154719
+],
+"label": "habitat"
+},
+{
+"input": "[Behaviour > Vocalization] They become much less vocal during the breeding season in order to attract less attention to their breeding grounds.",
+"proba": [
+0.921102,
+0.00245835,
+0.00182701,
+0.073917,
+0.000695528
+],
+"label": "voice"
+},
+{
+"input": "[Description] The song is typically a triple whistle cherra-warra-warra or foo-foo-foo.",
+"proba": [
+0.95897,
+0.0289816,
+0.00382882,
+0.00483686,
+0.00338313
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] It is found in northern and eastern Botswana, part of Namibia, Zimbabwe, South Africa and the coast of Mozambique.",
+"proba": [
+0.00240741,
+0.0057945,
+0.961442,
+0.0066941,
+0.0236615
+],
+"label": "habitat"
+},
+{
+"input": "[Description > Vocal behaviour] A noisy species, the female has the deep quack stereotypically associated with ducks.",
+"proba": [
+0.780395,
+0.14206,
+0.0123954,
+0.0424477,
+0.0227016
+],
+"label": "voice"
+},
+{
+"input": "[Uses] No eggs are permitted to be sold after 30 June.",
+"proba": [
+0.0226932,
+0.0202928,
+0.0304546,
+0.810109,
+0.116451
+],
+"label": "behaviour"
+},
+{
+"input": "[(lead)] It is the national bird of Malawi, Namibia, Zambia, and Zimbabwe.",
+"proba": [
+0.0211545,
+0.0468314,
+0.454857,
+0.036553,
+0.440604
+],
+"label": "habitat"
+},
+{
+"input": "[Taxonomy and systematics > Subspecies] Due to similar vocalisations and behaviour, as well as paraphyly of the traditional coal tit if the black-crested tit is excluded, the two are now considered conspecific.",
+"proba": [
+0.0988936,
+0.0196356,
+0.00915407,
+0.01461,
+0.857707
+],
+"label": "other"
+},
+{
+"input": "[Nomenclature and taxonomy > Relation to the cackling goose] The distinctions between the Canada geese and cackling geese have led to confusion and debate among ornithologists.",
+"proba": [
+0.093137,
+0.0680063,
+0.0816891,
+0.0615938,
+0.695574
+],
+"label": "other"
+},
+{
+"input": "[Distribution and status] It is most common in areas that have not burnt recently, and almost absent from recently burnt areas.",
+"proba": [
+0.0152776,
+0.0354326,
+0.602466,
+0.0419207,
+0.304903
+],
+"label": "habitat"
+},
+{
+"input": "[Predators and threats] Mute swans (Cygnus olor) have been known to attack or even kill mallards if they feel that the ducks pose a threat to their offspring.",
+"proba": [
+0.0205394,
+0.0220206,
+0.00915634,
+0.803183,
+0.145101
+],
+"label": "behaviour"
+},
+{
+"input": "[Description > Voice] In the novel, the eponymous hero propped up dead soldiers against the battlements to create the illusion that his fort was more strongly defended than it actually was.",
+"proba": [
+0.383721,
+0.196365,
+0.0530562,
+0.130694,
+0.236164
+],
+"label": "other"
+},
+{
+"input": "[(lead)] Despite the similarities in plumage to the egrets of the genus Egretta, it is more closely related to the herons of Ardea.",
+"proba": [
+0.0182045,
+0.0861422,
+0.0334547,
+0.0390675,
+0.823131
+],
+"label": "other"
+},
+{
+"input": "[(lead)] It is a common species, found in southern Africa, which has benefited from the increased nesting opportunities presented by the construction of bridges and dams.",
+"proba": [
+0.016038,
+0.0398545,
+0.542661,
+0.085787,
+0.31566
+],
+"label": "habitat"
+},
+{
+"input": "[Description > Vocal behaviour] Research conducted by Middlesex University on two English mallard populations found that the vocalisations of the mallard varies depending on their environment and have something akin to a regional accent, with urban mallards in London being much louder and more vociferous compared to rural mallards in Cornwall, serving as an adaptation to persistent levels of anthropogenic noise.",
+"proba": [
+0.557234,
+0.132294,
+0.069004,
+0.109467,
+0.132
+],
+"label": "appearance"
+},
+{
+"input": "[Relationship with humans] In adapting to human environments its song has been observed to change in noise-polluted urban environments.",
+"proba": [
+0.10971,
+0.0365461,
+0.11176,
+0.118177,
+0.623807
+],
+"label": "other"
+},
+{
+"input": "[Description > Voice] This appears to be intended to maintain the bond with the female.",
+"proba": [
+0.472125,
+0.408654,
+0.0228068,
+0.0595938,
+0.0368205
+],
+"label": "appearance"
+},
+{
+"input": "[(lead)] Its natural habitat is subtropical or tropical moist montane forests.",
+"proba": [
+0.00190427,
+0.00171985,
+0.986639,
+0.00307332,
+0.00666317
+],
+"label": "habitat"
+},
+{
+"input": "[Behaviour] Its call is a soft tseee, and the song is a wit-chee-chee-chee-cha cha cha cha chip, interspersed with mimicry of other species.",
+"proba": [
+0.960314,
+0.00370045,
+0.00427848,
+0.0240635,
+0.00764325
+],
+"label": "voice"
+},
+{
+"input": "[In popular culture] The common blackbird's melodious, distinctive song is mentioned in the poem Adlestrop by Edward Thomas;",
+"proba": [
+0.494397,
+0.048866,
+0.0589507,
+0.0447834,
+0.353003
+],
+"label": "other"
+},
+{
+"input": "[Relationship with humans] Francis Willughby mentions rooks in his Ornithology (1678): \"These birds are noisome to corn and grain: so that the husbandmen are forced to employ children, with hooting and crackers, and rattles of metal, and, finally by throwing of stones, to scare them away.\" He also mentions scarecrows \"placed up and down the fields, and dressed up in a country habit, which the birds taking for countrymen dare not come near the grounds where they stand\".",
+"proba": [
+0.104752,
+0.0536483,
+0.119159,
+0.241766,
+0.480674
+],
+"label": "other"
+},
+{
+"input": "[Description and taxonomy] The Philippine jungle crow was formally described in 1853 by the French naturalist Charles Lucien Bonaparte under the current binomial name Corvus philippinus.",
+"proba": [
+0.0129257,
+0.0212059,
+0.0134126,
+0.0084725,
+0.943983
+],
+"label": "other"
+},
+{
+"input": "[Description] The territorial advertising call is a loud, raucous, crow-like kerrak.",
+"proba": [
+0.963737,
+0.0230477,
+0.00346957,
+0.0039593,
+0.00578599
+],
+"label": "voice"
+},
+{
+"input": "[Calls] When a plover is defending a territory, a harsh chiza-chiza can be heard, followed by a purrr or squeak.",
+"proba": [
+0.893765,
+0.0106489,
+0.0193861,
+0.0465077,
+0.0296926
+],
+"label": "voice"
+},
+{
+"input": "[Description > Voice] Drumming on dead trees and branches, and sometimes suitable man-made structures, serves to maintain contact between paired adults and to advertise ownership of territory.",
+"proba": [
+0.318825,
+0.11352,
+0.0786545,
+0.408449,
+0.0805513
+],
+"label": "behaviour"
+},
+{
+"input": "[Behaviour and ecology > Voice] It is variable in pitch and has several variants, used in different situations.",
+"proba": [
+0.763141,
+0.0266751,
+0.0370873,
+0.128694,
+0.0444031
+],
+"label": "voice"
+},
+{
+"input": "[Description] The voice is a liquid-sounding warble, accompanied by imitations and whistles.",
+"proba": [
+0.891997,
+0.0676493,
+0.0138798,
+0.0081659,
+0.0183078
+],
+"label": "voice"
+},
+{
+"input": "[Taxonomy > Former subspecies] P. ibericus, the Iberian chiffchaff is brighter, greener on the rump, and yellower below than P. collybita, and has a tit-tit-tit-tswee-tswee song.",
+"proba": [
+0.124738,
+0.327249,
+0.0746793,
+0.0451584,
+0.428176
+],
+"label": "other"
+},
+{
+"input": "[Description > Song and calls] This is due to increased muscle mass and enlarged elements of the syringeal skeleton.",
+"proba": [
+0.739965,
+0.155077,
+0.0197063,
+0.0277701,
+0.0574817
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] The male bird has a strong voice and sings from exposed perches to attract a mate.",
+"proba": [
+0.638427,
+0.0739331,
+0.0644443,
+0.0856738,
+0.137522
+],
+"label": "voice"
+},
+{
+"input": "[Description > Song and calls] Older birds tend to have a wider repertoire than younger ones.",
+"proba": [
+0.858596,
+0.09099,
+0.0106269,
+0.0296875,
+0.0100999
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] The Aripuana antwren (Herpsilochmus stotzi) is an insectivorous bird in subfamily Thamnophilinae of family Thamnophilidae, the \"typical antbirds\".",
+"proba": [
+0.015263,
+0.0207317,
+0.0294511,
+0.0437199,
+0.890834
+],
+"label": "other"
+},
+{
+"input": "[Distribution, movements and habitat] In North Africa it resides primarily in oak forests, as well as in stands of Atlas cedar and even palm groves.",
+"proba": [
+0.00165924,
+0.00165636,
+0.956,
+0.037493,
+0.00319165
+],
+"label": "habitat"
+},
+{
+"input": "[Description and taxonomy] It also differs as it has a whiter base on its neck feathers and has a longer tail.",
+"proba": [
+0.00836912,
+0.952558,
+0.00681628,
+0.00764245,
+0.0246142
+],
+"label": "appearance"
+},
+{
+"input": "[(lead)] An omnivorous, generalist species, it prefers cliffs and mountainous areas for nesting, and has moved into cities and towns due to similarity to its original habitat.",
+"proba": [
+0.0271329,
+0.0409931,
+0.362301,
+0.273145,
+0.296428
+],
+"label": "habitat"
+},
+{
+"input": "[Predators and parasites] Seventeen strains of H. parabelopolskyi are found only in the blackcap, and form a monophyletic group; three further members of that group are found only in the garden warbler, and another three occur in the African hill babbler, supporting the shared ancestry of the three bird species.",
+"proba": [
+0.042534,
+0.0571842,
+0.19505,
+0.357374,
+0.347857
+],
+"label": "behaviour"
+},
+{
+"input": "[Description > Vocalisation] However, this behavior is only ever recorded in captivity.",
+"proba": [
+0.833321,
+0.0652981,
+0.0167858,
+0.0681628,
+0.0164326
+],
+"label": "voice"
+},
+{
+"input": "[Habitat and behaviour] This species is a common and tame bird typically seen in small parties, and does not form large flocks.",
+"proba": [
+0.0284698,
+0.0138676,
+0.0909353,
+0.82045,
+0.0462771
+],
+"label": "behaviour"
+},
+{
+"input": "[(lead)] They have a white head and neck with a broad black stripe that extends from the eye to the black crest.",
+"proba": [
+0.00500347,
+0.954736,
+0.0135466,
+0.012582,
+0.0141315
+],
+"label": "appearance"
+},
+{
+"input": "[(lead)] The African penguin (Spheniscus demersus), also known as the Cape penguin or the South African penguin, is a species of penguin confined to southern African waters.",
+"proba": [
+0.00851212,
+0.0182678,
+0.055971,
+0.046255,
+0.870994
+],
+"label": "other"
+},
+{
+"input": "[Distribution, movements and habitat] Young birds will disperse from their parents' territory, but usually not far.",
+"proba": [
+0.0105538,
+0.0058761,
+0.111996,
+0.865002,
+0.00657213
+],
+"label": "behaviour"
+},
+{
+"input": "[Behaviour] It is a noisy species, especially in colonies, with a familiar \"kree-ar\" call.",
+"proba": [
+0.573388,
+0.0289159,
+0.0609737,
+0.215752,
+0.12097
+],
+"label": "behaviour"
+},
+{
+"input": "[Distribution and movements] Two birds ringed in the east (Kwazulu-Natal and Mpumalanga) were subsequently recovered in the south of South Africa having moved between 800–1,300 km (500–810 mi).",
+"proba": [
+0.01261,
+0.0117936,
+0.744823,
+0.120578,
+0.110195
+],
+"label": "habitat"
+},
+{
+"input": "[(lead)] It is known to sometimes vocalize while approaching its nest, but the purpose or advantage of this behavior is unclear.",
+"proba": [
+0.348445,
+0.0308376,
+0.0390791,
+0.529986,
+0.0516522
+],
+"label": "behaviour"
+},
+{
+"input": "[Description] The male uses an advertisement call to encourage a female to join him at the nest, and both sexes use various greeting calls after a pair bond has been established.",
+"proba": [
+0.745941,
+0.138148,
+0.0110696,
+0.07941,
+0.0254314
+],
+"label": "voice"
+},
+{
+"input": "[Behaviour and ecology] They make loud harsh calls when disturbed.",
+"proba": [
+0.922284,
+0.00166177,
+0.00477293,
+0.0690642,
+0.00221719
+],
+"label": "voice"
+},
+{
+"input": "[Description > Song and calls] However, this sexual dimorphism is less pronounced than it is in songbird species like the zebra finch, where the male's syrinx is 100% larger than the female's syrinx.",
+"proba": [
+0.484928,
+0.464972,
+0.0146336,
+0.0190127,
+0.016454
+],
+"label": "appearance"
+},
+{
+"input": "[Habits] The wings will then be fluttered and displayed.",
+"proba": [
+0.376955,
+0.0917541,
+0.201483,
+0.239916,
+0.0898925
+],
+"label": "behaviour"
+},
+{
+"input": "[Description > Voice] A loud \"tink\" is used by adult males as an alarm or in territorial disputes.",
+"proba": [
+0.92906,
+0.0432216,
+0.00649837,
+0.0110926,
+0.0101272
+],
+"label": "voice"
+},
+{
+"input": "[Description] It has an extremely loud and distinctive \"haa-haa-haa-de-dah\" call—hence the onomatopoetic name.",
+"proba": [
+0.727189,
+0.18435,
+0.0293684,
+0.0086623,
+0.0504302
+],
+"label": "voice"
+},
+{
+"input": "[In popular culture] When the pie was opened the birds began to sing,",
+"proba": [
+0.105065,
+0.0202446,
+0.0266124,
+0.0540349,
+0.794043
+],
+"label": "other"
+},
+{
+"input": "[Predators and threats] The common chiffchaff is occasionally a host of brood parasitic cuckoos, including the common and Horsfield's cuckoos, but it recognises and rejects non-mimetic eggs and is therefore only rarely successfully brood-parasitised.",
+"proba": [
+0.0230365,
+0.0184574,
+0.0641367,
+0.739649,
+0.15472
+],
+"label": "behaviour"
+},
+{
+"input": "[Description] They have a clear sharp call note and the song consists of trills.",
+"proba": [
+0.996689,
+0.0026503,
+0.000221099,
+0.000231417,
+0.000208298
+],
+"label": "voice"
+},
+{
+"input": "[Predators and threats] In summer, a combination of hot temperatures and reduced water levels place mallards at an increased risk of contracting botulism, as these conditions are ideal for Clostridium botulinum to propagate, with the birds also more likely to come into contact with botulinum toxin produced by the bacteria.",
+"proba": [
+0.0636805,
+0.0519212,
+0.0996696,
+0.382572,
+0.402156
+],
+"label": "other"
+},
+{
+"input": "[Distribution and habitat > Habitat] In Africa, habitats include cultivated land, acacia scrub, mangroves and forest, and these warblers are found at altitudes up to 3,600 m (11,800 ft) in the east of the continent.",
+"proba": [
+0.000406402,
+0.000375524,
+0.994824,
+0.00200375,
+0.00238987
+],
+"label": "habitat"
+},
+{
+"input": "[Description] The call is a strident ki-och.",
+"proba": [
+0.914876,
+0.0819338,
+0.00133234,
+0.000606127,
+0.00125179
+],
+"label": "voice"
+},
+{
+"input": "[Description] Cuckoo nest predation and brood parasitism are major hazards to the breeding success of western Bonelli's warblers.",
+"proba": [
+0.0305035,
+0.0848421,
+0.0321754,
+0.805521,
+0.0469581
+],
+"label": "behaviour"
+},
+{
+"input": "[Description and taxonomy] The species is monotypic: no subspecies are recognised.",
+"proba": [
+0.0047696,
+0.0367397,
+0.00435281,
+0.00192246,
+0.952215
+],
+"label": "other"
+},
+{
+"input": "[Behaviour] The song, given while vibrating the wings, is a tiiiu or ki-ti-ti-ti trill, and a sharp cheerit is given when alarmed.",
+"proba": [
+0.921599,
+0.00756191,
+0.00642609,
+0.0568622,
+0.00755063
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] It is distributed across many parts of the Old World, across Africa, Europe, and Asia.",
+"proba": [
+0.0126945,
+0.0433884,
+0.662679,
+0.0659496,
+0.215289
+],
+"label": "habitat"
+},
+{
+"input": "[Behaviour > Feeding] The goldcrest may be out-competing the warbler for food, especially as the larger bird faces more competition from other insectivores, including other Phylloscopus warblers.",
+"proba": [
+0.0255266,
+0.0182091,
+0.00836989,
+0.911467,
+0.0364276
+],
+"label": "behaviour"
+},
+{
+"input": "[Description] The call is a strident double-rasped, hissing scream, dissimilar to that of its confusion species.",
+"proba": [
+0.807432,
+0.120278,
+0.00736658,
+0.0153987,
+0.0495241
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] They are non-migratory but are known to make nomadic movements in response to rain particularly during droughts.",
+"proba": [
+0.0297237,
+0.0163356,
+0.0153229,
+0.918067,
+0.0205509
+],
+"label": "behaviour"
+},
+{
+"input": "[In myth and legend] Pilgrims from all over Egypt brought thousands of ibis offerings to four or more main temples, which at their peak mummified and buried thousands of birds a year in gigantic and ancient catacombs (one complex was in operation for 700 years).",
+"proba": [
+0.087848,
+0.0628316,
+0.143154,
+0.495187,
+0.210979
+],
+"label": "behaviour"
+},
+{
+"input": "[(lead)] The Eurasian blackcap (Sylvia atricapilla) is a bird usually known simply as the blackcap.",
+"proba": [
+0.0217879,
+0.0743443,
+0.0376618,
+0.0631972,
+0.803009
+],
+"label": "other"
+},
+{
+"input": "[(lead)] This 51–53 cm long duck is non-migratory, but undertakes some local seasonal movements.",
+"proba": [
+0.0554013,
+0.144671,
+0.0349412,
+0.715643,
+0.0493436
+],
+"label": "behaviour"
+},
+{
+"input": "[In myth and legend] On account of this deed it is (say the Arabians) that the ibis has come to be greatly honored by the Egyptians, and the Egyptians also agree that it is for this reason that they honor these birds.",
+"proba": [
+0.0753253,
+0.0727037,
+0.102402,
+0.232804,
+0.516764
+],
+"label": "other"
+},
+{
+"input": "[Description > Vocal behaviour] The female will often call with a sequence of 2–10 quacks in a row, starting loud and with the volume gradually decreasing.",
+"proba": [
+0.972495,
+0.013649,
+0.00120913,
+0.0103063,
+0.00234025
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] The long, sharply pointed beak is pinkish-yellow and the legs are brown.",
+"proba": [
+0.0153446,
+0.858756,
+0.0256064,
+0.0346114,
+0.0656816
+],
+"label": "appearance"
+},
+{
+"input": "[Taxonomy and evolution] C. r. syriacus Roselaar, 1995 – Turkey to Israel east to southwest Iran (some ornithologists do not recognise this subspecies) C. r. rudis (Linnaeus, 1758) – Egypt and Africa south of the Sahara C. r. leucomelanurus Reichenbach, 1851 – east Afghanistan through India to south China and north Indochina C. r. travancoreensis Whistler, 1935 – southwest India C. r. insignis Hartert, 1910 – east and southeast China, Hainan Island",
+"proba": [
+0.012588,
+0.0176434,
+0.673421,
+0.0193988,
+0.276949
+],
+"label": "habitat"
+},
+{
+"input": "[Description] The call of the western Bonelli's warbler is a disyllabic hu-it, differing from that of the eastern Bonelli's warbler which is a hard chup, reminiscent of a crossbill or a house sparrow.",
+"proba": [
+0.806385,
+0.0644191,
+0.0329455,
+0.0114241,
+0.0848262
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] They are also known for their aggressive and fearless behavior, often attacking and driving away much larger animals, including birds of prey, when their nest is in danger.",
+"proba": [
+0.0201446,
+0.00941964,
+0.00617596,
+0.955596,
+0.0086635
+],
+"label": "behaviour"
+},
+{
+"input": "[Breeding range] Birds in tropical Africa are resident apart from seasonal movements.",
+"proba": [
+0.0131494,
+0.0108132,
+0.137704,
+0.825824,
+0.0125091
+],
+"label": "behaviour"
+},
+{
+"input": "[(lead)] Historically, farmers have accused the birds of damaging their crops and have made efforts to drive them away or kill them.",
+"proba": [
+0.0688173,
+0.12268,
+0.0833301,
+0.314653,
+0.41052
+],
+"label": "other"
+},
+{
+"input": "[Relationships with humans] A traditional Indian medicine, Ciṭṭukkuruvi lēkiyam in Tamil, was sold with similar aphrodisiac claims.",
+"proba": [
+0.0286912,
+0.0650423,
+0.0660729,
+0.0657158,
+0.774478
+],
+"label": "other"
+},
+{
+"input": "[Distribution and habitat > North America] About the same date, the Portland Song Bird Club released 35 pairs of common starlings in Portland, Oregon.",
+"proba": [
+0.0285795,
+0.00812482,
+0.863037,
+0.0276324,
+0.072626
+],
+"label": "habitat"
+},
+{
+"input": "[Description] Other calls include rasping croaks, when alarmed, and hisses.",
+"proba": [
+0.862579,
+0.0792046,
+0.0121644,
+0.025935,
+0.0201169
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] It is native to the Afrotropics, mostly south of the equator.",
+"proba": [
+0.0105319,
+0.0251226,
+0.831884,
+0.028413,
+0.104049
+],
+"label": "habitat"
+},
+{
+"input": "[Description] The hooded crow, with its contrasted greys and blacks, is visually distinct from both the carrion crow and the rook, but the  call notes of the hooded and carrion crows are almost indistinguishable.",
+"proba": [
+0.279499,
+0.623214,
+0.0253905,
+0.0372149,
+0.0346815
+],
+"label": "appearance"
+},
+{
+"input": "[Behaviour > Breeding] A male attracts a female to his territory through song and a display involving raising the black crown feathers, fluffing the tail, slow wingbeats, and a short flapping flight.",
+"proba": [
+0.491734,
+0.0786353,
+0.00758763,
+0.412313,
+0.00973063
+],
+"label": "behaviour"
+},
+{
+"input": "[Habits] Unlike other red-billed hornbills, Southern red-billed hornbills do not raise their wings in display.",
+"proba": [
+0.242812,
+0.167185,
+0.166808,
+0.352064,
+0.0711314
+],
+"label": "behaviour"
+},
+{
+"input": "[Description > Voice] One of the most familiar is a \"teacher, teacher\", often likened to a squeaky wheelbarrow wheel, which is used in proclaiming ownership of a territory.",
+"proba": [
+0.653237,
+0.084257,
+0.0302708,
+0.109282,
+0.122953
+],
+"label": "voice"
+},
+{
+"input": "[Cited texts] Wiesbaden: Franz Steiner.",
+"proba": [
+0.0626179,
+0.0782148,
+0.149108,
+0.202669,
+0.507391
+],
+"label": "other"
+},
+{
+"input": "[Bird calls] To bystanders, this does not sound like it comes from two different birds.",
+"proba": [
+0.848351,
+0.0144875,
+0.0246521,
+0.0528028,
+0.0597064
+],
+"label": "voice"
+},
+{
+"input": "[Description > Voice] One explanation for the great tit's wide repertoire is the Beau Geste hypothesis.",
+"proba": [
+0.603378,
+0.183493,
+0.052649,
+0.0494292,
+0.111051
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] The Siberian blue robin (Larvivora cyane) is a small passerine bird that was formerly classified as a member of the thrush family, Turdidae, but is now more generally considered to belong to the Old World flycatcher family, Muscicapidae.",
+"proba": [
+0.00293853,
+0.00588983,
+0.00338822,
+0.00869696,
+0.979086
+],
+"label": "other"
+},
+{
+"input": "[Description] The call, shriller when uttered by males, is a weee-ah, hyo-hyo or a heee-ah, heeah-heeah.",
+"proba": [
+0.939723,
+0.0454161,
+0.00352265,
+0.00462964,
+0.00670836
+],
+"label": "voice"
+},
+{
+"input": "[Predators and threats] Mallards are also preyed upon by other waterside apex predators, such as grey herons (Ardea cinerea), great blue herons (Ardea herodias) and black-crowned night herons (Nycticorax nycticorax), the European herring gull (Larus argentatus), the wels catfish (Silurus glanis), and the northern pike (Esox lucius).",
+"proba": [
+0.0580463,
+0.0899312,
+0.0631126,
+0.555069,
+0.23384
+],
+"label": "behaviour"
+},
+{
+"input": "[Description] The Eurasian magpie has a distinctive call.",
+"proba": [
+0.55481,
+0.408258,
+0.00895155,
+0.0054793,
+0.0225014
+],
+"label": "appearance"
+},
+{
+"input": "[(lead)] It is found in a band across Africa between the Sahara and the Equator.",
+"proba": [
+0.00385501,
+0.0167996,
+0.937815,
+0.0148716,
+0.0266591
+],
+"label": "habitat"
+},
+{
+"input": "[Breeding range] In 2022, nesting was observed in Corsica.",
+"proba": [
+0.0166272,
+0.00795708,
+0.165784,
+0.750927,
+0.0587042
+],
+"label": "behaviour"
+},
+{
+"input": "[In culture] In Saint François d'Assise, an opera by Messiaen, the orchestration is based on bird song.",
+"proba": [
+0.19273,
+0.0312438,
+0.0654589,
+0.0536581,
+0.656909
+],
+"label": "other"
+},
+{
+"input": "[(lead)] The northern white-faced owl (Ptilopsis leucotis) is a species of owl in the family Strigidae.",
+"proba": [
+0.00504024,
+0.0288301,
+0.0229756,
+0.0125886,
+0.930565
+],
+"label": "other"
+},
+{
+"input": "[Description] The main call is a loud croaking \"fraaank\", but a variety of guttural and raucous noises are heard at the breeding colony.",
+"proba": [
+0.952164,
+0.0298414,
+0.00606262,
+0.00860635,
+0.00332519
+],
+"label": "voice"
+},
+{
+"input": "[Taxonomy > Subspecies] Nominate P. c. collybita and P. c. tristis do not recognize each other's songs.",
+"proba": [
+0.153758,
+0.049482,
+0.0505472,
+0.0160743,
+0.730138
+],
+"label": "other"
+},
+{
+"input": "[Behaviour and ecology > Breeding] The male common blackbird attracts the female with a courtship display consisting of oblique runs combined with head-bowing movements, an open beak, and a \"strangled\" low song.",
+"proba": [
+0.594214,
+0.0415562,
+0.018415,
+0.337585,
+0.00822959
+],
+"label": "voice"
+},
+{
+"input": "[Description] The male's song, given throughout the year, is a soft twitter of melodious chirps.",
+"proba": [
+0.860604,
+0.0870144,
+0.0123536,
+0.0276539,
+0.0123742
+],
+"label": "voice"
+},
+{
+"input": "[Behaviour and ecology > Breeding] During the courtship display, the males rapidly raise and lower their head feathers, lift and open their tails like fans, and call in soft tones that are quite distinct from their usual chatter.",
+"proba": [
+0.77968,
+0.0307341,
+0.00707766,
+0.179688,
+0.00282083
+],
+"label": "voice"
+},
+{
+"input": "[Behaviour and ecology > Feeding] A Spanish study compared that genus with the insectivorous firecrest and Phylloscopus warblers.",
+"proba": [
+0.0156538,
+0.0176437,
+0.00912751,
+0.92693,
+0.030645
+],
+"label": "behaviour"
+},
+{
+"input": "[Cultural depictions and folklore] In The Book of Laughter and Forgetting (1979), Milan Kundera notes that Franz Kafka's father Hermann had a sign in front of his shop with a jackdaw painted next to his name, since \"kavka\" means jackdaw in Czech.",
+"proba": [
+0.0776168,
+0.0360813,
+0.0657983,
+0.064818,
+0.755686
+],
+"label": "other"
+},
+{
+"input": "[Description > Song and calls] The male starling's syrinx is around 35% larger than its female counterpart.",
+"proba": [
+0.606303,
+0.359727,
+0.00908844,
+0.0192602,
+0.0056218
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] Its call is tsit-it-it, and the song is warbled goldfinch-like trills and whistles given in display flight or from a high perch.",
+"proba": [
+0.994651,
+0.000588811,
+0.00204847,
+0.00138603,
+0.00132613
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] The spur-winged goose (Plectropterus gambensis) is a large, Sub-Saharan African waterbird in the family Anatidae, which includes geese and shelducks.",
+"proba": [
+0.0107335,
+0.0265981,
+0.0603372,
+0.0424946,
+0.859836
+],
+"label": "other"
+},
+{
+"input": "[Description > Vocalisations] Western jackdaws are voluble birds.",
+"proba": [
+0.863112,
+0.0721144,
+0.0347314,
+0.0120293,
+0.0180125
+],
+"label": "voice"
+},
+{
+"input": "[Predators and threats] In North America, adult mallards face no fewer than 15 species of birds of prey, from northern harriers (Circus hudsonius) and short-eared owls (Asio flammeus) (both smaller than a mallard) to huge bald (Haliaeetus leucocephalus) and golden eagles (Aquila chrysaetos), and about a dozen species of mammalian predators, not counting several more avian and mammalian predators who threaten eggs and nestlings.",
+"proba": [
+0.0158858,
+0.0601011,
+0.0312691,
+0.578946,
+0.313798
+],
+"label": "behaviour"
+},
+{
+"input": "[Nomenclature and taxonomy > Relation to the cackling goose] The cackling goose was originally considered to be the same species or several subspecies of the Canada goose.",
+"proba": [
+0.0105066,
+0.00499937,
+0.00668142,
+0.00569805,
+0.972115
+],
+"label": "other"
+},
+{
+"input": "[Description] The honk refers to the call of the male Canada goose, whilst  the hrink call refers to the female goose.",
+"proba": [
+0.889619,
+0.0705385,
+0.00840372,
+0.00809701,
+0.0233414
+],
+"label": "voice"
+},
+{
+"input": "[Description] The call is a distinctive loud piping, very similar to Eurasian oystercatchers.",
+"proba": [
+0.937853,
+0.0552682,
+0.00193864,
+0.00148156,
+0.00345892
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] The female lays around 12 eggs and incubates them alone, although both parents raise the chicks.",
+"proba": [
+0.0639935,
+0.0550788,
+0.0410297,
+0.782268,
+0.0576305
+],
+"label": "behaviour"
+},
+{
+"input": "[Taxonomy] The Maasai people call it ol-korrok from the sound of its call.",
+"proba": [
+0.874008,
+0.00199046,
+0.0056601,
+0.00130675,
+0.117034
+],
+"label": "voice"
+},
+{
+"input": "[Predators and threats] The predation-avoidance behaviour of sleeping with one eye open, allowing one brain hemisphere to remain aware while the other half sleeps, was first demonstrated in mallards, although it is believed to be widespread among birds in general.",
+"proba": [
+0.0423963,
+0.0305619,
+0.0627972,
+0.743605,
+0.120639
+],
+"label": "behaviour"
+},
+{
+"input": "[(lead)] This is a highly territorial bird which will chase off not only others of the same species, but also shrikes, doves and rollers.",
+"proba": [
+0.0918526,
+0.116609,
+0.12633,
+0.348191,
+0.317017
+],
+"label": "behaviour"
+},
+{
+"input": "[Habitat and Foraging] In non-breeding seasons they join other flocks to forage with up to 500 birds.",
+"proba": [
+0.011388,
+0.00500653,
+0.0234513,
+0.956727,
+0.0034269
+],
+"label": "behaviour"
+},
+{
+"input": "[(lead)] Some subspecies with restricted ranges are more threatened.",
+"proba": [
+0.0170403,
+0.091952,
+0.167444,
+0.0258711,
+0.697693
+],
+"label": "other"
+},
+{
+"input": "[(lead)] The nest can be constructed in a tree, a bush, a cavity, or a disused nest of another species.",
+"proba": [
+0.0247396,
+0.0227935,
+0.0306289,
+0.711794,
+0.210044
+],
+"label": "behaviour"
+},
+{
+"input": "[Description > Vocalizations] This bird is notably vocal, often commencing the dawn chorus and often is the last heard at dusk.",
+"proba": [
+0.987091,
+0.00584288,
+0.0026837,
+0.00146277,
+0.00291915
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] This benefits both species, but it has been implicated in the spread of tick-borne animal diseases.",
+"proba": [
+0.0489462,
+0.0955456,
+0.175998,
+0.287199,
+0.392311
+],
+"label": "other"
+},
+{
+"input": "[(lead)] The common chiffchaff (Phylloscopus collybita), or simply the chiffchaff, is a common and widespread leaf warbler which breeds in open woodlands throughout northern and temperate Europe and the Palearctic.",
+"proba": [
+0.0188111,
+0.0362193,
+0.755367,
+0.0454923,
+0.14411
+],
+"label": "habitat"
+},
+{
+"input": "[Survival > Predation] The house sparrow's main predators are cats and birds of prey, but many other animals prey on them, including corvids, squirrels, and even humans—the house sparrow has been consumed in the past by people in many parts of the world, and it still is in parts of the Mediterranean.",
+"proba": [
+0.0197126,
+0.0265524,
+0.0275793,
+0.777537,
+0.148619
+],
+"label": "behaviour"
+},
+{
+"input": "[Behaviour > Begging coordination between siblings] Usually, there are 3–5 begging events/hour, each lasting around one minute.",
+"proba": [
+0.103846,
+0.0473737,
+0.0575011,
+0.737382,
+0.0538972
+],
+"label": "behaviour"
+},
+{
+"input": "[Behaviour > Feeding] In 2026, this behaviour was also observed in New Zealand's Lake Alexandrina, with mallards observed preying upon the chicks of the pūteketeke and subsequently euthanised.",
+"proba": [
+0.026084,
+0.00980631,
+0.0357772,
+0.903444,
+0.0248883
+],
+"label": "behaviour"
+},
+{
+"input": "[Distribution and habitat] The common chiffchaff breeds across Europe and Asia east to eastern Siberia and north to about 70°N, with isolated populations in northwest Africa, northern and western Turkey and northwestern Iran.",
+"proba": [
+0.00058108,
+0.0014113,
+0.990066,
+0.00299924,
+0.00494234
+],
+"label": "habitat"
+},
+{
+"input": "[Taxonomy] O. m. rueppellii (Verreaux, J, 1856) – south Sudan to central Ethiopia and north Kenya O. m. morio (Linnaeus, 1766) – Southern red-winged starling: Uganda and Kenya to Botswana and south South Africa",
+"proba": [
+0.0242198,
+0.0371873,
+0.373197,
+0.0524082,
+0.512988
+],
+"label": "other"
+},
+{
+"input": "[Distribution, movements and habitat] Birds were introduced to the Almaty Province in what is now Kazakhstan in 1960–61 and became established, although their present status is unclear.",
+"proba": [
+0.0170192,
+0.0113347,
+0.522104,
+0.0937975,
+0.355744
+],
+"label": "habitat"
+},
+{
+"input": "[(lead)] It builds a bulky stick nest and lays 2–4 eggs.",
+"proba": [
+0.0147325,
+0.021094,
+0.0663421,
+0.859378,
+0.0384539
+],
+"label": "behaviour"
+},
+{
+"input": "[Behaviour > Breeding] The downy precocial chicks leave the nest after one day and are then fed and cared for by both parents for 55–60 days.",
+"proba": [
+0.012844,
+0.00184787,
+0.001288,
+0.982633,
+0.00138735
+],
+"label": "behaviour"
+},
+{
+"input": "[Taxonomy > The Atlantic islands] It is likely that the initial colonisation was of the easternmost islands, with a subsequent spread to the central and western island groups from the western caldera of São Miguel, where both eastern and western song types are found.",
+"proba": [
+0.042218,
+0.0076596,
+0.866954,
+0.00680174,
+0.0763671
+],
+"label": "habitat"
+},
+{
+"input": "[Taxonomy] The genus name is derived from the Ancient Greek ptuon (πτύον), \"a fan\", referring to the shape of the opened tail, and Procne (Πρόκνη), a mythological girl who was turned into a swallow.",
+"proba": [
+0.00345118,
+0.00715537,
+0.00418434,
+0.00297956,
+0.98223
+],
+"label": "other"
+},
+{
+"input": "[Behavior and ecology > Vocalization] Females respond with a “gra-gra-gra-…”.",
+"proba": [
+0.939338,
+0.0153834,
+0.00275088,
+0.0420165,
+0.000511644
+],
+"label": "voice"
+},
+{
+"input": "[(lead)] The grey wagtail (Motacilla cinerea) is a member of the wagtail family, Motacillidae, measuring around 18–19 cm overall length.",
+"proba": [
+0.0225033,
+0.237437,
+0.0388855,
+0.0613572,
+0.639817
+],
+"label": "other"
+},
+{
+"input": "[Description and subspecies] The swee waxbill is 9–10 cm long with a grey head and breast, pale yellow belly, olive back and wings, red lower back and rump, and a black tail.",
+"proba": [
+0.00103976,
+0.99612,
+0.000719214,
+0.00103596,
+0.00108461
+],
+"label": "appearance"
+}
+]

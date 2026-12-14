@@ -16,6 +16,7 @@
 use crate::db::Db;
 use crate::services::import::ImportProgress;
 use crate::services::regions::enc;
+use crate::services::sentence_clf::{self, Label, Model};
 use anyhow::{anyhow, Result};
 use serde::{Deserialize, Serialize};
 use sqlx::Row;
@@ -493,10 +494,131 @@ struct WikiPageText {
 }
 
 fn apply_wikipedia(out: &mut Fetched, page: &WikiPageText) {
+    apply_wikipedia_with(out, page, sentence_clf::model());
+}
+
+/// The lead becomes the summary; every other sentence is routed onto a card.
+/// With the classifier (the normal case) that's sentence by sentence; without it
+/// — only if the embedded model failed to parse — by heading, the old way.
+fn apply_wikipedia_with(out: &mut Fetched, page: &WikiPageText, model: Option<&Model>) {
     let (lead, sections) = split_sections(&page.extract);
     if !lead.is_empty() {
         out.summary = Some(clamp_text(&lead, MAX_FIELD));
     }
+    match model {
+        Some(m) => route_by_sentence(out, m, &lead, &sections),
+        None => route_by_heading(out, sections, &page.extract),
+    }
+    out.source_url = Some(format!(
+        "https://en.wikipedia.org/wiki/{}",
+        enc(&page.title.replace(' ', "_"))
+    ));
+}
+
+/// Sections that are apparatus rather than prose about the bird. Matched on the
+/// whole heading: a substring test would also drop "Call notes" or "Food sources".
+const APPARATUS_HEADINGS: &[&str] = &[
+    "see also", "references", "notes", "notes and references", "external links",
+    "further reading", "gallery", "sources", "bibliography", "citations", "footnotes",
+    "cited texts", "works cited",
+];
+
+fn is_apparatus(heading: &str) -> bool {
+    APPARATUS_HEADINGS.contains(&heading.trim().to_lowercase().as_str())
+}
+
+/// Classify every sentence and put it on its card, so a call description filed
+/// under "Description" or "Breeding" still reaches voice, and a "Diet, feeding
+/// and call" section's hunting prose stays out of it. Sentences classified
+/// "other" (taxonomy, culture, conservation…) aren't shown, as before.
+///
+/// Order is kept, and so are paragraphs: consecutive same-card sentences of one
+/// paragraph stay one paragraph on that card.
+fn route_by_sentence(out: &mut Fetched, model: &Model, lead: &str, sections: &[Section]) {
+    let mut cards = Cards::default();
+    for sec in sections {
+        if is_apparatus(&sec.heading) || sec.parent.as_deref().is_some_and(is_apparatus) {
+            continue;
+        }
+        // Same "[Parent > Sub]" form the model was trained on.
+        let label = match &sec.parent {
+            Some(p) => format!("{p} > {}", sec.heading),
+            None => sec.heading.clone(),
+        };
+        cards.add(model, &label, &sec.body);
+    }
+    // The lead is already the summary, so only borrow its voice sentences, and
+    // only when the body had none — plenty of stubs describe the call nowhere else.
+    if cards.voice.is_empty() {
+        let mut from_lead = Cards::default();
+        from_lead.add(model, "(lead)", lead);
+        cards.voice = from_lead.voice;
+    }
+    for (field, paras) in [
+        (Field::Appearance, cards.appearance),
+        (Field::Habitat, cards.habitat),
+        (Field::Behaviour, cards.behaviour),
+        (Field::Voice, cards.voice),
+    ] {
+        if !paras.is_empty() {
+            push_field(out, field, paras.join("\n\n"));
+        }
+    }
+}
+
+/// Text collected per card by `route_by_sentence`: one entry per section that
+/// contributed, joined with a blank line when stored — the same layout the
+/// heading rules produced, which the detail pane renders with `pre-line`.
+#[derive(Default)]
+struct Cards {
+    appearance: Vec<String>,
+    habitat: Vec<String>,
+    behaviour: Vec<String>,
+    voice: Vec<String>,
+}
+
+impl Cards {
+    /// Classify one section's sentences onto the cards. `explaintext` puts each
+    /// paragraph on its own line, so a line is a paragraph: within the section,
+    /// a card's sentences from one paragraph are joined with spaces and its
+    /// paragraphs with a newline.
+    fn add(&mut self, model: &Model, section: &str, body: &str) {
+        let mut here: [Vec<String>; 4] = Default::default(); // paragraphs per card
+        for para in body.lines().map(str::trim).filter(|l| !l.is_empty()) {
+            let mut per_card: [Vec<&str>; 4] = Default::default();
+            for sentence in split_sentences(para) {
+                let card = match model.classify(section, sentence) {
+                    Label::Appearance => 0,
+                    Label::Habitat => 1,
+                    Label::Behaviour => 2,
+                    Label::Voice => 3,
+                    Label::Other => continue,
+                };
+                per_card[card].push(sentence);
+            }
+            for (paras, sentences) in here.iter_mut().zip(per_card) {
+                if !sentences.is_empty() {
+                    paras.push(sentences.join(" "));
+                }
+            }
+        }
+        let [appearance, habitat, behaviour, voice] = here;
+        for (mine, paras) in [
+            (&mut self.appearance, appearance),
+            (&mut self.habitat, habitat),
+            (&mut self.behaviour, behaviour),
+            (&mut self.voice, voice),
+        ] {
+            if !paras.is_empty() {
+                mine.push(paras.join("\n"));
+            }
+        }
+    }
+}
+
+/// The pre-classifier routing: by heading, with keyword rules for voice. Kept as
+/// the fallback for a model that fails to load.
+fn route_by_heading(out: &mut Fetched, sections: Vec<Section>, extract: &str) {
     for sec in sections {
         // A sub-heading usually names the field itself ("Calls and song"); when
         // it doesn't ("Subspecies"), it belongs to its enclosing section.
@@ -530,13 +652,8 @@ fn apply_wikipedia(out: &mut Fetched, page: &WikiPageText) {
     // the middle of Description or Behaviour prose. Voice is the field an
     // ear-trainer most wants, so go looking for it sentence by sentence.
     if out.voice.is_none() {
-        out.voice = voice_sentences(&page.extract);
+        out.voice = voice_sentences(extract);
     }
-
-    out.source_url = Some(format!(
-        "https://en.wikipedia.org/wiki/{}",
-        enc(&page.title.replace(' ', "_"))
-    ));
 }
 
 async fn store(db: &Db, bird_id: i64, f: &Fetched) -> Result<()> {
@@ -1212,17 +1329,94 @@ Eats insects taken from the ground.
 Citations here.
 ";
 
+    fn page(extract: &str) -> WikiPageText {
+        WikiPageText { title: "Cape robin-chat".into(), extract: extract.into(), image: None }
+    }
+
+    /// The heading-rule fallback (no model). The tests using this pin the old
+    /// routing, which still runs if the embedded model fails to load.
     fn sections_by_field(extract: &str) -> Fetched {
         let mut out = Fetched::default();
-        apply_wikipedia(
-            &mut out,
-            &WikiPageText {
-                title: "Cape robin-chat".into(),
-                extract: extract.into(),
-                image: None,
-            },
-        );
+        apply_wikipedia_with(&mut out, &page(extract), None);
         out
+    }
+
+    /// The normal path: the embedded sentence classifier.
+    fn classified(extract: &str) -> Fetched {
+        let mut out = Fetched::default();
+        let model = sentence_clf::model().expect("embedded model loads");
+        apply_wikipedia_with(&mut out, &page(extract), Some(model));
+        out
+    }
+
+    #[test]
+    fn classifier_finds_a_call_filed_under_description() {
+        let f = classified("\
+Lead paragraph.
+
+== Description ==
+Adults are 20 cm long with a rufous crown and grey upperparts. The call is a harsh, repeated kek-kek-kek.
+");
+        let voice = f.voice.expect("voice");
+        assert!(voice.contains("kek-kek-kek"), "got: {voice}");
+        let appearance = f.appearance.expect("appearance");
+        assert!(appearance.contains("rufous crown") && !appearance.contains("kek"), "got: {appearance}");
+    }
+
+    /// The rock kestrel case, which the heading rules needed `partition_voice` for.
+    #[test]
+    fn classifier_splits_a_mixed_section() {
+        let f = classified("\
+Lead paragraph about the rock kestrel.
+
+== Behavior ==
+=== Diet, feeding and call ===
+Rock kestrels feed on a wide variety of organisms, mostly invertebrates.
+Hover hunting describes the method whereby the kestrel remains stationary in the air.
+Their call is a harsh chay-chay-chay, unlike the common kestrel's kee-kee-kee.
+");
+        let voice = f.voice.expect("voice");
+        assert!(voice.contains("chay-chay-chay") && !voice.contains("Hover"), "got: {voice}");
+        let behaviour = f.behaviour.expect("behaviour");
+        assert!(behaviour.contains("Hover hunting") && !behaviour.contains("chay"), "got: {behaviour}");
+    }
+
+    /// "Song" inside a bird's name is what the keyword rules tripped on.
+    ///
+    /// Known limit, not asserted here: a bag-of-words model can't tell naming
+    /// from sound when one sentence does both ("The Maasai call it ol-korrok
+    /// from the sound of its call" lands on voice). That's one of four voice
+    /// false positives on the 641-sentence hand-labelled set.
+    #[test]
+    fn classifier_ignores_naming_and_skips_apparatus_only() {
+        let f = classified("\
+Lead paragraph.
+
+== Taxonomy ==
+The song thrush was formally described by the German naturalist Christian Ludwig Brehm in 1831.
+
+== Call notes ==
+The contact call is a thin, high seep, given constantly while foraging.
+
+== References ==
+The alarm call is a harsh rattle, Smith (2004).
+");
+        let voice = f.voice.expect("voice");
+        assert!(voice.contains("high seep"), "'Call notes' must not be dropped as apparatus: {voice}");
+        assert!(!voice.contains("Brehm"), "got: {voice}");
+        assert!(!voice.contains("rattle"), "references leaked: {voice}");
+    }
+
+    #[test]
+    fn classifier_takes_voice_from_the_lead_when_the_body_has_none() {
+        let f = classified("\
+The Knysna turaco is a large turaco endemic to South Africa. It has a loud kow-kow-kow-kow call.
+
+== Distribution ==
+It lives in evergreen forest along the southern coast.
+");
+        assert!(f.voice.expect("voice").contains("kow-kow"));
+        assert!(f.habitat.expect("habitat").contains("evergreen forest"));
     }
 
     #[test]
